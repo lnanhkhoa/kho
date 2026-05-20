@@ -4,19 +4,19 @@ The KHO web product. Phase 1 = bootstrap.
 
 ## Stack
 
-- Next.js 15 (App Router) + TypeScript
+- Next.js 16 (App Router) + TypeScript
 - Tailwind CSS v4
-- pnpm
+- npm
 - ESLint (Next preset)
 - Deploy: GitHub Actions -> GitHub Pages (static export)
 
 ## Dev loop
 
 ```bash
-pnpm install
-pnpm dev          # http://localhost:3000
-pnpm lint         # ESLint
-pnpm next build   # static export -> ./out
+npm install
+npm run dev       # http://localhost:3000
+npm run lint      # ESLint
+npm run build     # static export -> ./out
 ```
 
 ## Deploy
